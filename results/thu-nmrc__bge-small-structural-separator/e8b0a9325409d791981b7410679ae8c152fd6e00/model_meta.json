@@ -1,0 +1,44 @@
+{
+    "loader_kwargs": {},
+    "name": "thu-nmrc/bge-small-structural-separator",
+    "revision": "e8b0a9325409d791981b7410679ae8c152fd6e00",
+    "release_date": "2026-07-14",
+    "languages": [
+        "eng-Latn"
+    ],
+    "n_parameters": 33360000,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 11720448,
+    "memory_usage_mb": null,
+    "max_tokens": 512.0,
+    "embed_dim": 384,
+    "license": "mit",
+    "open_weights": true,
+    "public_training_code": "https://github.com/thu-nmrc/bge-small-structural-separator/tree/e8b0a9325409d791981b7410679ae8c152fd6e00/training",
+    "public_training_data": "https://allenai.org/data/s2orc",
+    "framework": [
+        "PyTorch",
+        "Transformers"
+    ],
+    "reference": "https://github.com/thu-nmrc/bge-small-structural-separator",
+    "similarity_fn_name": "cosine",
+    "use_instructions": false,
+    "training_datasets": [],
+    "adapted_from": "BAAI/bge-small-en-v1.5",
+    "superseded_by": null,
+    "modalities": [
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": null,
+    "contacts": [
+        "thu-nmrc"
+    ],
+    "experiment_kwargs": null,
+    "output_dtypes": null,
+    "extra_requirements_groups": null,
+    "loader": "StructuralSeparatorSearch",
+    "is_cross_encoder": false
+}
